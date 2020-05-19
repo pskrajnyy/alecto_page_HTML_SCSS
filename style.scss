@@ -5,7 +5,7 @@ $color-grey: #87949E;
 $color-grey-background: #F9FAFA;
 $color-green: #17DAA3;
 
-$transition: all 2s;
+$transition: all 1s;
 $font-main: 'Raleway', sans-serif;
 $font-second: 'Source Sans Pro', sans-serif;
 
@@ -68,8 +68,7 @@ section {
     font-size: 14px;
     text-align: center;
     text-decoration: none;
-    cursor: pointer;
-    border-width: 2px;
+    cursor: pointer;    
     border-style: solid;
     background-position: 100% 0;
     background-size: 300%;
@@ -77,18 +76,17 @@ section {
     transition: $transition;
 }
 
-.btn:hover {
+.btn:hover {    
     background-position: 0 100%;
 }
 
 .btn-one {
-    border-color: $color-white;
     color: $color-white;
     background-image: linear-gradient(135deg, $color-white, 50%, transparent 50%);
 }
 
 .btn-one:hover {
-    color: $color-black;
+    color: $color-black;   
 }
 
 .btn-two {
@@ -140,6 +138,7 @@ section {
                     color: $color-white;
                     font-size: 14px;
                     font-weight: bold;
+                    transition: $transition;
                 }
 
                 a:hover {
@@ -153,10 +152,12 @@ section {
             color: $color-white;
             font-size: 20px;
             margin: auto;
+            cursor: pointer;
         }
 
         i:hover {
             color: $color-green;
+            transition: $transition;
         }
     }
     
@@ -227,6 +228,7 @@ section {
             i:hover {
                 background: $color-green;
                 color: $color-white;
+                transition: $transition;
             }
 
             p {
@@ -260,14 +262,14 @@ section {
         padding: 40px 0;
     
         .portfolio-image {
-            width: 45%;
+            width: 50%;
             padding: 0;
         }
 
         .portfolio-description {
-            width: 45%;
+            width: 50%;
             text-align: left;
-            margin: auto 30px;
+            padding: 0 30px;
     
             p {
                 font-size: 18px;
@@ -417,7 +419,7 @@ section {
             z-index: 3;
             p {
                 color: $color-white;
-                font-size: 70px;
+                font-size: 50px;
                 font-family: $font-main;
             }
         }
@@ -646,6 +648,7 @@ section {
                 font-size: 18px;
                 text-decoration: none;
                 color: $color-black;
+                transition: $transition;
             }
 
             a:hover {
@@ -765,7 +768,7 @@ section {
         .about-elements {
             .about-element {
                 width: 50%;
-                padding-top: 70px;
+                padding: 20px;
             }
         }
     }
@@ -776,11 +779,18 @@ section {
         }
 
         .portfolio-description {
-            width: 100%;
+            width: 100% !important;
+            text-align: center !important;
+            
 
             p {
                 text-align: center;
             }
+        }
+
+        .portfolio-element:nth-child(2) {
+            flex-direction: column-reverse;
+            align-items: center;
         }
     }
 
@@ -794,6 +804,15 @@ section {
             p:first-of-type {
                 font-size: 20px ;
             }
+        }
+    }
+
+    .service-element {   
+        text-align: center;     
+        padding-right: 0px !important;
+
+        .service-description {
+             margin-left: 0 !important;
         }
     }
 }
@@ -811,7 +830,7 @@ section {
     }
 }
 
-@media (max-width:1000px) {
+@media (max-width:1030px) {
     .our-services {
         .service-elements {
             .service-element {
